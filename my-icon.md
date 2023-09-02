@@ -1,3 +1,3 @@
 test page
 
-![my icon](https://github.com/redpalico/redpalico/blob/main/myicon.jpg)
+![my icon](https://github.com/redpalico/redpalico/blob/main/images/myicon.jpg)
