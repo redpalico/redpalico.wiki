@@ -11,4 +11,4 @@ Welcome to the redpalico wiki!
 
 おおお
 
-[[testへのリンク|test]]
+[[my iconへのリンク|my icon]]
